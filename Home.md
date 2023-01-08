@@ -1,1 +1,1 @@
-Welcome to the emotion_detection_system wiki!
+Welcome to the emotion detection system wiki!
