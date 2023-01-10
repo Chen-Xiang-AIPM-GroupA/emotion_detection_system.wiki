@@ -128,7 +128,8 @@ Microsoft Project :
 
 PowerPoint :
 
-<img src="https://github.com/Chen-Xiang-AIPM-GroupA/emotion_detection_system/blob/main/PMP-Plan/assets/PPSchedule.png" width="200%">
+<img src="https://github.com/Chen-Xiang-AIPM-GroupA/emotion_detection_system/blob/main/PMP-Plan/assets/Schedule.jpg" width="50%">
+<img src="https://github.com/Chen-Xiang-AIPM-GroupA/emotion_detection_system/blob/main/PMP-Plan/assets/PowerPoint.png" width="200%">
 
 # **D. EXECUTING THE PROJECT**
 
